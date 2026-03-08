@@ -1,0 +1,373 @@
+/* Professional Admin Dashboard Styles - Premium Refresh */
+
+.root {
+    -fx-font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Sidebar Styling - Deep Gradient */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #0f172a, #1e293b, #334155);
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 20, 0, 5, 0);
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 20;
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: #f8fafc;
+}
+
+.nav-button-active {
+    -fx-background-color: rgba(99, 102, 241, 0.15);
+    -fx-text-fill: #818cf8;
+    -fx-font-weight: bold;
+    -fx-border-color: #6366f1;
+    -fx-border-width: 0 0 0 4;
+}
+
+/* Cards Styling - Neumorphic/Clean Modern */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.04), 15, 0, 0, 8);
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 1;
+}
+
+.stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+    -fx-font-weight: 800;
+    -fx-letter-spacing: 0.5px;
+    -fx-text-transform: uppercase;
+}
+
+.stat-value {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1e293b;
+}
+
+/* TableView Styling - Premium Data Grid */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 12 12 0 0;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 50;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 48;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #fbfcfe;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: rgba(99, 102, 241, 0.08);
+}
+
+/* Form Styles - Sleek Inputs */
+.form-container {
+    -fx-background-color: white;
+    -fx-padding: 16;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.03), 20, 0, 0, 4);
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 1;
+}
+
+.text-field,
+.combo-box {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+    -fx-text-fill: #334155;
+    -fx-transition: all 0.2s ease;
+}
+
+.text-field:hover,
+.combo-box:hover {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #6366f1;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #6366f1;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.1), 10, 0, 0, 0);
+}
+
+.action-button {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+    -fx-font-weight: 800;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-padding: 12 28;
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.3), 15, 0, 0, 4);
+}
+
+.action-button:hover {
+    -fx-background-color: #4f46e5;
+    -fx-translate-y: -1;
+}
+
+.secondary-button {
+    -fx-background-color: white;
+    -fx-text-fill: #64748b;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-padding: 8 20;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+}
+
+.logout-button {
+    -fx-background-color: rgba(239, 68, 68, 0.1);
+    -fx-text-fill: #ef4444;
+    -fx-border-color: #ef4444;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-transition: all 0.3s;
+}
+
+.logout-button:hover {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+}
+
+/* Alerts & Notifications Panel */
+.alerts-panel {
+    -fx-background-color: #fff4ed;
+    -fx-padding: 8 20;
+    -fx-background-radius: 12;
+    -fx-border-color: #ffedd5;
+    -fx-border-width: 1;
+}
+
+.alert-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #9a3412;
+}
+
+.alert-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #c2410c;
+}
+
+.alert-icon-button {
+    -fx-background-color: white;
+    -fx-background-radius: 50;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-text-fill: #ea580c;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 5, 0, 0, 2);
+}
+
+/* View Toggle Buttons */
+.toggle-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #64748b;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-padding: 6 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s;
+}
+
+.toggle-button:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.toggle-button-active {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+}
+
+/* Calendar View Styling */
+.calendar-scroll-pane {
+    -fx-background-color: white;
+    -fx-background: white;
+    -fx-border-color: #f1f5f9;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.calendar-grid {
+    -fx-background-color: white;
+    -fx-padding: 10;
+}
+
+.calendar-header-cell {
+    -fx-background-color: #0f172a;
+    -fx-padding: 10;
+    -fx-alignment: CENTER;
+    -fx-border-color: #1e293b;
+    -fx-border-width: 0 1 1 0;
+}
+
+.calendar-header-label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-weight: 900;
+    -fx-font-size: 12px;
+}
+
+.calendar-time-cell {
+    -fx-background-color: #f8fafc;
+    -fx-padding: 10;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 0 1 1 0;
+    -fx-min-height: 24;
+    -fx-min-width: 70;
+}
+
+.calendar-time-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+    -fx-font-weight: 600;
+}
+
+.calendar-slot {
+    -fx-background-color: white;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 0 1 1 0;
+    -fx-min-height: 24;
+}
+
+/* Schedule Block Styling - Advanced */
+.schedule-block {
+    -fx-padding: 0;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 8, 0, 0, 3);
+    -fx-cursor: hand;
+}
+
+.schedule-block:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.30), 14, 0, 0, 5);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.schedule-block-course {
+    -fx-font-size: 10px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+    -fx-padding: 4 8 2 8;
+    -fx-background-color: rgba(0, 0, 0, 0.18);
+}
+
+.schedule-block-year-badge {
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-background-radius: 4;
+    -fx-padding: 1 4;
+}
+
+.schedule-block-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white;
+    -fx-padding: 2 8;
+}
+
+.schedule-block-subtitle {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #fde68a;
+    -fx-padding: 1 8;
+}
+
+.schedule-block-time {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: rgba(0, 0, 0, 0.20);
+    -fx-padding: 2 8 4 8;
+}
+
+/* Schedule Block Colors */
+.bg-blue {
+    -fx-background-color: #3b82f6;
+}
+
+.bg-purple {
+    -fx-background-color: #a855f7;
+}
+
+.bg-orange {
+    -fx-background-color: #f97316;
+}
+
+.bg-green {
+    -fx-background-color: #10b981;
+}
+
+.bg-pink {
+    -fx-background-color: #ec4899;
+}
+
+.bg-indigo {
+    -fx-background-color: #6366f1;
+}
+
+.bg-cyan {
+    -fx-background-color: #06b6d4;
+}

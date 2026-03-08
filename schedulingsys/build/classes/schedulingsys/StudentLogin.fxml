@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+
+<HBox style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="schedulingsys.StudentLoginController">
+
+    <!-- ======================== LEFT BRANDING PANEL ======================== -->
+    <VBox alignment="CENTER" prefWidth="420" spacing="0"
+          style="-fx-background-color: linear-gradient(to bottom, #1a1a2e, #16213e, #0f3460);">
+        <padding>
+            <Insets bottom="60" left="50" right="50" top="60" />
+        </padding>
+
+        <!-- Logo -->
+        <ImageView fitHeight="160.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@final-cjc-logo-1.png" />
+            </image>
+        </ImageView>
+
+        <Region prefHeight="25" />
+
+        <!-- College Name -->
+        <Label style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;" text="COR JESU COLLEGE" />
+
+        <Region prefHeight="8" />
+
+        <!-- Tagline -->
+        <Label style="-fx-text-fill: rgba(255,255,255,0.6); -fx-font-size: 12;" text="Scheduling Management System" />
+
+        <Region prefHeight="30" />
+
+        <!-- Decorative Separator Line -->
+        <Region maxWidth="60" prefHeight="2" prefWidth="60"
+                style="-fx-background-color: linear-gradient(to right, transparent, #e94560, transparent); -fx-background-radius: 1;" />
+
+        <Region prefHeight="25" />
+
+        <!-- Inspirational text -->
+        <Label alignment="CENTER" maxWidth="260"
+               style="-fx-text-fill: rgba(255,255,255,0.45); -fx-font-size: 11; -fx-font-style: italic;"
+               text="Ametur Cor Jesu, Ametur Cor Mariae!" wrapText="true" />
+
+        <!-- Decorative Circles -->
+        <Region prefHeight="40" />
+        <HBox alignment="CENTER" spacing="8">
+            <Circle fill="rgba(233,69,96,0.8)" radius="4" />
+            <Circle fill="rgba(233,69,96,0.5)" radius="4" />
+            <Circle fill="rgba(233,69,96,0.3)" radius="4" />
+        </HBox>
+    </VBox>
+
+    <!-- ======================== RIGHT STUDENT LOGIN PANEL ======================== -->
+    <VBox alignment="CENTER" style="-fx-background-color: white;" HBox.hgrow="ALWAYS">
+        <padding>
+            <Insets bottom="50" left="60" right="60" top="50" />
+        </padding>
+
+        <!-- Welcome Header -->
+        <Label style="-fx-text-fill: #2d3436; -fx-font-size: 28; -fx-font-weight: bold;" text="Welcome Student" />
+
+        <Region prefHeight="6" />
+
+        <Label style="-fx-text-fill: #3498db; -fx-font-size: 13; -fx-font-weight: bold;" text="STUDENT PORTAL" />
+
+        <Region prefHeight="6" />
+
+        <Label style="-fx-text-fill: #b2bec3; -fx-font-size: 12;" text="Please sign in to access your schedule" />
+
+        <Region prefHeight="35" />
+
+        <!-- Username Field -->
+        <VBox alignment="CENTER_LEFT" maxWidth="320" spacing="8">
+            <Label style="-fx-text-fill: #636e72; -fx-font-size: 10; -fx-font-weight: bold;" text="USERNAME" />
+            <TextField fx:id="usernameField" prefWidth="320" promptText="Enter your username"
+                       style="-fx-background-color: #f8f9fa; -fx-text-fill: #2d3436; -fx-prompt-text-fill: #b2bec3; -fx-background-radius: 8; -fx-border-color: #dfe6e9; -fx-border-radius: 8; -fx-padding: 14 16; -fx-font-size: 13;" />
+        </VBox>
+
+        <Region prefHeight="18" />
+
+        <!-- Password Field -->
+        <VBox alignment="CENTER_LEFT" maxWidth="320" spacing="8">
+            <Label style="-fx-text-fill: #636e72; -fx-font-size: 10; -fx-font-weight: bold;" text="PASSWORD" />
+            <PasswordField fx:id="passwordField" prefWidth="320" promptText="Enter your password"
+                           style="-fx-background-color: #f8f9fa; -fx-text-fill: #2d3436; -fx-prompt-text-fill: #b2bec3; -fx-background-radius: 8; -fx-border-color: #dfe6e9; -fx-border-radius: 8; -fx-padding: 14 16; -fx-font-size: 13;" />
+        </VBox>
+
+        <Region prefHeight="8" />
+
+        <!-- Error / Status Message -->
+        <Label fx:id="messageLabel" maxWidth="320" style="-fx-text-fill: #e94560; -fx-font-size: 11;" text="" wrapText="true" />
+
+        <Region prefHeight="22" />
+
+        <!-- Login Button -->
+        <Button fx:id="loginButton" defaultButton="true" onAction="#handleStudentLoginAction" prefHeight="46" prefWidth="320"
+                style="-fx-background-color: linear-gradient(to right, #3498db, #2980b9); -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-radius: 8; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(52,152,219,0.35), 12, 0.2, 0, 3);"
+                text="SIGN IN" />
+
+        <Region prefHeight="20" />
+
+        <!-- Divider -->
+        <HBox alignment="CENTER" maxWidth="320" spacing="12">
+            <Region prefHeight="1" style="-fx-background-color: #ecf0f1;" HBox.hgrow="ALWAYS" />
+            <Label style="-fx-text-fill: #b2bec3; -fx-font-size: 10; -fx-font-weight: bold;" text="OR" />
+            <Region prefHeight="1" style="-fx-background-color: #ecf0f1;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <Region prefHeight="18" />
+
+        <!-- Back to Admin Login Link -->
+        <HBox alignment="CENTER" spacing="5">
+            <Label style="-fx-text-fill: #636e72; -fx-font-size: 12;" text="Are you an admin?" />
+            <Hyperlink fx:id="adminLink" onAction="#handleBackToAdminAction"
+                       style="-fx-text-fill: #e94560; -fx-font-size: 12; -fx-font-weight: bold; -fx-border-color: transparent;"
+                       text="Admin Login" />
+        </HBox>
+
+        <Region prefHeight="8" />
+
+
+
+        <!-- Footer -->
+        <Label style="-fx-text-fill: #dfe6e9; -fx-font-size: 9;" text="© 2026 Cor Jesu College. All rights reserved." />
+
+    </VBox>
+
+</HBox>

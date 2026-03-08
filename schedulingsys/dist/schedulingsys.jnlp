@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="schedulingsys.jnlp">
+  <information>
+    <title>schedulingsys</title>
+    <vendor>ULYSSES</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="lib\mysql-connector-j-9.6.0.jar" size="2602989" download="eager" />
+    <jar href="schedulingsys.jar" size="1098382" download="eager" />
+  </resources>
+  <jfx:javafx-desc  width="800" height="600" main-class="schedulingsys.Schedulingsys"  name="schedulingsys" />
+  <update check="always"/>
+</jnlp>
